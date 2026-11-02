@@ -266,9 +266,11 @@ cd ../..
 
 Check that stdout is a single JSON object, like `{"clue": "metal", "count": 2}` or `{"guesses": ["mercury"]}`.
 
-**2. Play a match** against one of the example teams, from the root of the repo:
+**2. Play a match** against one of the example teams, from the root of the repo. Start with
+`random_bot`, which plays random legal moves. If you can't beat it consistently, something's wrong:
 
 ```bash
+go run ./cmd/match my_team random_bot
 go run ./cmd/match my_team test_student
 ```
 

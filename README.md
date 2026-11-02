@@ -165,6 +165,7 @@ Links for students:
 - **[BOT_GUIDE.md](BOT_GUIDE.md)**: everything students need, including the protocol, legal clues, timeouts, fair-play rules, and how to test.
 - **[examples/](examples)**: minimal Python bots, the official word list, and sample requests.
 - **[students/test_student](students/test_student)** and **[students/test_student_2](students/test_student_2)**: two complete example teams with different strategies.
+- **[students/random_bot](students/random_bot)**: a baseline that plays legal but random moves. Any real bot should beat it.
 
 For developers: the protocol is defined in [botproto/](botproto) (Go structs, a JSON Schema, and the match runner),
 and team loading and match output are in [arena/](arena).
