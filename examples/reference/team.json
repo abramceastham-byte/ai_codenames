@@ -1,0 +1,4 @@
+{
+  "spymaster": "python3 proxy.py",
+  "operative": "python3 proxy.py"
+}
